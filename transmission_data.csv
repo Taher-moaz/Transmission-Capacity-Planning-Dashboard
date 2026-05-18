@@ -1,0 +1,66 @@
+Link ID,Region,Type,Route,Vendor,Capacity (Mbps),Current Peak Util (%),Growth Rate (%/mo),Months to Congestion,Availability (%),MTTR (hrs),Status
+TXL-CAI-001,Cairo,E-Band,Nasr City→Heliopolis,NEC,500,79.1,0.6,22,99.1,2.3,At risk
+TXL-CAI-002,Cairo,E-Band,Maadi→Dokki,Nokia,500,98,2.5,0,99.8,7,Critical
+TXL-CAI-003,Cairo,Microwave,6th Oct→Giza,Nokia,372,73.1,0.2,36,98.7,11.5,At risk
+TXL-CAI-004,Cairo,Microwave,Zamalek→Downtown,Ericsson,378,75.7,0.5,35,99.3,4.6,At risk
+TXL-CAI-005,Cairo,Leased,Helwan→Moqattam,Ericsson,182,77.1,2.1,8,99.2,2.6,At risk
+TXL-CAI-006,Cairo,Leased,Nasr City→Heliopolis,Huawei,100,98,2.1,0,99.5,5.8,Critical
+TXL-CAI-007,Cairo,Fiber,Maadi→Dokki,Ericsson,7571,98,1.8,0,100,6.5,Critical
+TXL-ALE-008,Alexandria,E-Band,Sidi Gaber→Montaza,Ericsson,500,66.9,0.3,36,99.6,7.9,OK
+TXL-ALE-009,Alexandria,Leased,Borg→Stanley,Ericsson,139,59.6,0.7,36,98.5,4.8,OK
+TXL-ALE-010,Alexandria,Leased,Miami→Smouha,NEC,100,98,0.5,0,99.8,7.8,Critical
+TXL-ALE-011,Alexandria,Microwave,Kafr El-Sheikh→Damanhur,NEC,200,80.2,2.4,5,98.7,11.2,At risk
+TXL-DEL-012,Delta,E-Band,Tanta→Mansoura,Nokia,716,90.7,0.8,0,98.7,7.1,Critical
+TXL-DEL-013,Delta,Microwave,Damietta→Zagazig,NEC,200,98,1.7,0,99.2,4.1,Critical
+TXL-DEL-014,Delta,E-Band,Benha→Shibin,Nokia,500,98,2,0,99.5,10.4,Critical
+TXL-DEL-015,Delta,Microwave,Menouf→Banha,Nokia,200,62.3,1.3,29,99.5,11.9,OK
+TXL-DEL-016,Delta,E-Band,Tanta→Mansoura,Ericsson,500,62.9,0.1,36,98.6,10.3,OK
+TXL-UPP-017,Upper Egypt,Microwave,Assiut→Sohag,Ericsson,360,60.8,1,36,98.9,6.9,OK
+TXL-UPP-018,Upper Egypt,E-Band,Luxor→Qena,NEC,957,59.9,0.8,36,99.3,4.6,OK
+TXL-UPP-019,Upper Egypt,Leased,Aswan→Edfu,Nokia,100,89,0.9,2,99.2,4.5,Critical
+TXL-UPP-020,Upper Egypt,Leased,Minya→Mallawi,Ericsson,170,95.2,1.5,0,98.8,5.8,Critical
+TXL-UPP-021,Upper Egypt,Leased,Assiut→Sohag,Huawei,100,87.4,2.3,2,99.9,7.7,Critical
+TXL-SIN-022,Sinai,Fiber,Arish→Rafah,NEC,2203,72.7,1.4,16,99.2,11.5,At risk
+TXL-SIN-023,Sinai,Fiber,Ismailia→Suez,Ericsson,7661,97.1,0.8,0,99.3,8.9,Critical
+TXL-SIN-024,Sinai,E-Band,Sharm→Dahab,Ericsson,500,97.1,1.9,0,99.9,2.4,Critical
+TXL-SIN-025,Sinai,Leased,Taba→Nuweiba,Ericsson,130,98,1.7,0,99.2,4.5,Critical
+TXL-RED-026,Red Sea,Leased,Hurghada→Safaga,Ericsson,151,67.3,2.1,14,99.6,11,OK
+TXL-RED-027,Red Sea,E-Band,Marsa Alam→El-Quseir,NEC,768,98,2.5,0,99.4,9.8,Critical
+TXL-RED-028,Red Sea,Fiber,Ain Sukhna→Sokhna Port,NEC,2000,81.2,0.6,18,99.6,2.2,At risk
+TXL-RED-029,Red Sea,Leased,Hurghada→Safaga,Ericsson,145,79.3,1.4,10,99.4,2.3,At risk
+
+=== MONTHLY NETWORK TOTALS ===
+Month,Total Peak Throughput (Gbps)
+Jun 24,15.3
+Jul 24,15.5
+Aug 24,15.6
+Sep 24,15.8
+Oct 24,16
+Nov 24,16.2
+Dec 24,16.4
+Jan 25,16.6
+Feb 25,16.8
+Mar 25,17
+Apr 25,17.2
+May 25,17.4
+Jun 25,17.6
+Jul 25,17.8
+Aug 25,18
+Sep 25,18.3
+Oct 25,18.5
+Nov 25,18.7
+Dec 25,18.9
+Jan 26,19.2
+Feb 26,19.4
+Mar 26,21.2
+Apr 26,21.5
+May 26,21.8
+
+=== CAPEX BUDGET vs ACTUAL ===
+Programme,Budget (EGP M),Actual (EGP M),Variance (%)
+MW capacity upgrades,120,81,-32.5
+Fiber backbone rollout,95,74,-22.1
+E-Band new links,42,30,-28.6
+IP/MPLS core upgrade,68,55,-19.1
+New BTS backhaul,105,91,-13.3
+O&M & leased circuits,58,53,-8.6
